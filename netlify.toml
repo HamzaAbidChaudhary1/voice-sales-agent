@@ -1,0 +1,12 @@
+[build]
+  # Adjust this to the folder your front‑end builds to (e.g., out, build, dist)
+  publish = "out"
+  command = "npm run export"
+
+# Proxy all calls from the Netlify site to the ngrok tunnel.
+# This lets the front‑end use a relative URL like "/api/chat" without hard‑coding the tunnel URL.
+[[redirects]]
+  from = "/api/*"
+  to = "https://eraser-unbridle-education.ngrok-free.dev/api/:splat"
+  status = 200
+  force = true

@@ -1,0 +1,10 @@
+pipecat-ai[ollama,piper,whisper,openai,twilio]
+fastapi
+uvicorn[standard]
+python-dotenv
+supabase
+numpy
+pydantic
+pydantic-settings
+requests
+aiohttp
